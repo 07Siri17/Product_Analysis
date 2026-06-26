@@ -1,4 +1,3 @@
-Here’s a polished **README.md** draft you can upload to GitHub for your project. It summarizes the phases, methodology, and insights in a professional way:
 
 ---
 
